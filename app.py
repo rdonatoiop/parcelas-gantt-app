@@ -12,7 +12,7 @@ st.title("Parcelas – Gantt de Pagamentos")
 # ----------------------------
 # UI controls
 # ----------------------------
-uploaded_file = st.file_uploader("Upload CSV da fatura", type="csv")
+uploaded_file = st.file_uploader("Upload CSV da fatura")
 start_month = st.date_input(
     "Mês inicial da projeção",
     value=datetime.today().replace(day=1)
